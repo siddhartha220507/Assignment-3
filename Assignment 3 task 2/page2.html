@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunmall</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet"/>
+</head>
+<body>
+    <main>
+        <nav>
+            <div class="title">
+                <img src="./logo.png" alt="Logo" class="logo">
+            </div>
+            <div class="navlinks">
+                <a class="#" href="">HOME</a>
+                <a class="#" href="">ABOUT</a>
+                <a class="#" href="">CHIPS</a>
+                <a class="#" href="">SERVICES</a>
+                <a class="#" href="">CONTACT</a>
+            </div>
+            <div class="searchbar">
+                <input type="text" placeholder="Search...">
+                <button><i class="ri-search-line"></i></button>
+            </div>
+        </nav>
+        <section>
+            <img src="./main image.png" alt="Image" class="mainimg">
+            <div class="b1"><i class="ri-star-fill"></i> 100% REAL INGREDIENTS</div>
+            <div class="b2">
+                <h1>EAT OUR <span>GRILLED</span> <br> POTATO CHIPS</h1>
+            </div>
+            <div class="b3"><p>Lorem ipsum dolor sit amet consectetur<br> adipisicing elit. Quisquam, quae</p></div>
+        <div class="b4">
+                <button class="b4btn1"><i class="ri-shopping-basket-fill"></i>ADD TO CART</button>
+                <div class="counter">
+                    <button class="counterbtn" onclick="decrease()">-</button>
+                    <span id="counter-value">1</span>
+                    <button class="counterbtn" onclick="increase()">+</button>
+                </div>
+        </div>
+            <div class="b5">
+                <div class="b5-1"> 
+                <div><i class="ri-leaf-fill"></i></div>
+                <div>
+                    <h5>100% NATURAL</h5>
+                    <h6>No artificial preservatives</h6>
+                </div>
+                </div>
+                <div class="b5-2">
+                <div><i class="ri-fire-fill"></i></div>
+                <div>
+                    <h5>OVEN GRILLED</h5>
+                    <h6>Not fried in oil</h6>
+                </div>
+                </div>
+                <div class="b5-3">
+                <div><i class="ri-heart-3-fill"></i></div> 
+                <div>
+                    <h5>TASTY & CRUNCHY</h5>
+                    <h6>Irrestible bite</h6>
+                </div>
+                </div>
+            </div>
+            <div class="b6">
+                
+                    <div class="b6-1">
+                        <h1>OUR TOP <br> FLAVOURS</h1>
+                        <div class="arrow-buttons">
+                            <button class="left"><i class="ri-arrow-left-s-line"></i></button>
+                            <button class="right"><i class="ri-arrow-right-s-line"></i></button>
+                        </div>
+                    </div>
+                    <div class="b6-2 flavour-card">
+                        <div class="flavour-image-container"><img src="./image1.png" alt="Chips Bag"></div>
+                        <div class="flavour-info">
+                            <h1>SOUR CREAM & ONION</h1>
+                            <div class="rating-row">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <span>(4.5)</span>
+                            </div>
+                            <h2>₹20</h2>
+                            <button class="ordernow">ORDER NOW <i class="ri-arrow-right-line"></i></button>
+                        </div>
+                    </div>
+                    <div class="b6-3 flavour-card">
+                        <div class="flavour-image-container"><img src="./image2.png" alt="Chips Bag"></div>
+                        <div class="flavour-info">
+                            <h1>PERI PERI SPICE</h1>
+                            <div class="rating-row">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <span>(4.5)</span>
+                            </div>
+                            <h2>₹20</h2>
+                            <button class="ordernow">ORDER NOW <i class="ri-arrow-right-line"></i></button>
+                        </div>
+                    </div>
+                    <div class="b6-4 flavour-card">
+                        <div class="flavour-image-container"><img src="./image3.png" alt="Chips Bag"></div>
+                        <div class="flavour-info">
+                            <h1>ONION & TOMATO</h1>
+                            <div class="rating-row">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <span>(4.5)</span>
+                            </div>
+                            <h2>₹20</h2>
+                            <button class="ordernow">ORDER NOW <i class="ri-arrow-right-line"></i></button>
+                        </div>
+                    </div>
+            </div>
+        </section>
+    </main>
+<script>
+    let count = 1;
+    const valueDisplay = document.getElementById("counter-value");
+    
+    function increase() {
+        count++;
+        valueDisplay.innerText = count;
+    }
+    
+    function decrease() {
+        if(count > 1) { 
+            count--;
+            valueDisplay.innerText = count;
+        }
+    }
+</script>
+</body>
+</html>
